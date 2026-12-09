@@ -7,3 +7,4 @@ server/.env
 server/.env.*
 !server/.env.example
 .DS_Store
+work/boopboard-client/
